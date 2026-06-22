@@ -1,0 +1,27 @@
+{
+  "name": "gymtracker-plugin",
+  "version": "0.1.0",
+  "description": "Universal MCP server + Claude Code plugin for Gymtracker",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "gymtracker-mcp": "dist/index.js" },
+  "files": ["dist"],
+  "engines": { "node": ">=22.12.0" },
+  "packageManager": "npm@10.9.4",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.19",
+    "typescript": "^5.9.0",
+    "vitest": "^4.0.0"
+  }
+}

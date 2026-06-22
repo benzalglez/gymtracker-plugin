@@ -1,0 +1,8 @@
+src/
+tests/
+plugins/
+examples/
+docs/
+.gitlab-ci.yml
+tsconfig.json
+vitest.config.ts
