@@ -1,0 +1,16 @@
+{
+  "name": "gymtracker",
+  "owner": { "name": "Codin Team" },
+  "metadata": {
+    "description": "Gymtracker plugin for Claude Code (MCP server + coaching skills)",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "gym",
+      "source": "./plugins/gym",
+      "description": "Read and write your Gymtracker data from Claude Code via MCP, plus a coaching skill.",
+      "license": "MIT"
+    }
+  ]
+}

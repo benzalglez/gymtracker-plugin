@@ -1,0 +1,30 @@
+{
+  "name": "gym",
+  "description": "Gymtracker MCP server + coaching skill",
+  "author": { "name": "Codin Team" },
+  "homepage": "https://gitlab.com/ia-apps/codin/gymtracker-plugin",
+  "repository": "https://gitlab.com/ia-apps/codin/gymtracker-plugin",
+  "license": "MIT",
+  "keywords": ["gym", "fitness", "mcp", "gymtracker"],
+  "userConfig": {
+    "GYMTRACKER_URL": {
+      "type": "string",
+      "title": "Gymtracker URL",
+      "description": "Base URL of your Gymtracker Worker (e.g. https://gym.example.com)",
+      "required": true
+    },
+    "GYMTRACKER_TOKEN": {
+      "type": "string",
+      "title": "Gymtracker API token",
+      "description": "API token created from your Gymtracker /api/tokens page",
+      "required": true,
+      "sensitive": true
+    },
+    "GYMTRACKER_ALLOW_DELETE": {
+      "type": "string",
+      "title": "Allow delete tools",
+      "description": "Set to 1 to also expose destructive delete tools (off by default)",
+      "required": false
+    }
+  }
+}

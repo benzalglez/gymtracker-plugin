@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "gymtracker": {
+      "command": "npx",
+      "args": ["-y", "gymtracker-plugin"],
+      "env": {
+        "GYMTRACKER_URL": "${user_config.GYMTRACKER_URL}",
+        "GYMTRACKER_TOKEN": "${user_config.GYMTRACKER_TOKEN}",
+        "GYMTRACKER_ALLOW_DELETE": "${user_config.GYMTRACKER_ALLOW_DELETE}"
+      }
+    }
+  }
+}
