@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gymtracker": {
+      "command": "npx",
+      "args": ["-y", "gymtracker-plugin"],
+      "env": {
+        "GYMTRACKER_URL": "https://gym.example.com",
+        "GYMTRACKER_TOKEN": "paste-your-token-here"
+      }
+    }
+  }
+}
