@@ -5,7 +5,7 @@ Add to `~/.codex/config.toml` (note: Codex uses TOML, and `env` is a nested tabl
 ```toml
 [mcp_servers.gymtracker]
 command = "npx"
-args = ["-y", "gymtracker-plugin"]
+args = ["-y", "@codin_es/gymtracker-plugin"]
 startup_timeout_sec = 30   # npx may download the package on first run
 
 [mcp_servers.gymtracker.env]
@@ -22,5 +22,5 @@ Or via the CLI:
 codex mcp add gymtracker \
   --env GYMTRACKER_URL=https://gym.example.com \
   --env GYMTRACKER_TOKEN=paste-your-token-here \
-  -- npx -y gymtracker-plugin
+  -- npx -y @codin_es/gymtracker-plugin
 ```

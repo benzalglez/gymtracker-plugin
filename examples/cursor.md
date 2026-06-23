@@ -9,7 +9,7 @@ These clients use the standard `mcpServers` JSON shape. Put it in:
   "mcpServers": {
     "gymtracker": {
       "command": "npx",
-      "args": ["-y", "gymtracker-plugin"],
+      "args": ["-y", "@codin_es/gymtracker-plugin"],
       "env": {
         "GYMTRACKER_URL": "https://gym.example.com",
         "GYMTRACKER_TOKEN": "${env:GYMTRACKER_TOKEN}"
