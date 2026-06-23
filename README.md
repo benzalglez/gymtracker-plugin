@@ -22,7 +22,7 @@ Lets AI coding agents (Claude Code, Codex, Cursor, …) read and write your trai
 
 ### Claude Code (plugin)
 ```
-/plugin marketplace add https://gitlab.com/ia-apps/codin/gymtracker-plugin.git
+/plugin marketplace add https://gitlab.com/codin-public/gymtracker-plugin.git
 /plugin install gym@gymtracker
 ```
 You'll be prompted for your URL and token. Adds `/gym:log`, `/gym:summary`, `/gym:coach`.
